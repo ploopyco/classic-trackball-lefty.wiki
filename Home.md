@@ -1,0 +1,1 @@
+[Head on over to the Wiki for the right-handed mouse](https://github.com/ploopyco/mouse/wiki). Everything is practically the same, except it's mirrored, of course.
